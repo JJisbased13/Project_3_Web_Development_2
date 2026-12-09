@@ -1,12 +1,7 @@
 packages:
   - .
+
 allowBuilds:
-  builds: true
+  bcrypt: true
+  sharp: true
 minimumReleaseAge: 2880
-permissions:
-  bcrypt:
-    build: true
-  builds:
-    skills: true
-  sharp:
-    build: true
